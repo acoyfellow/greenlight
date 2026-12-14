@@ -15,7 +15,7 @@ One Durable Object. One SQLite database. Zero containers. Instant cold start.
 - Export a proof bundle JSON you can share with users, teammates, or investors.
 
 ```
-npm install greenlight
+npm install github:acoyfellow/greenlight
 ```
 
 ---
